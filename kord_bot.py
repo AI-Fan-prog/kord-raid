@@ -8,7 +8,7 @@ import socket, struct, random, sys, time, argparse, os, threading
 
 SERVER = ("158.69.191.131", 27015)
 ROOM = "whendafuckingbelsring/1"
-KEY = "eHztdWB37fnxnhtvqFXbrLn7YAo7tCr6NkbMGutNASk="
+KEY = "AB1obbUE4gx5LqoH/gkiSkX/Mo4kqABy0E0Wq8XCtdI="  # Meta-Kord v19-Key (geknappt 01.01.2027)
 TTS_DEFAULT = "PLAY DUB NIGHT LIVE ON STEAM STORE YOU UGLY NIGGERS"
 PCAP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kord_cap.pcapng")
 PROTO = 13
