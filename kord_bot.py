@@ -64,7 +64,12 @@ def get_templates():
     """Vorlagen nur EINMAL aus dem 13-MB-Capture parsen (Swarm-tauglich)."""
     global _TEMPL
     if _TEMPL is None:
-        _TEMPL = extract_templates()
+        jpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kord_templates.json")
+        if os.path.exists(jpath):
+            import json as _json
+            _TEMPL = {k: bytes.fromhex(v) for k, v in _json.load(open(jpath)).items()}
+        else:
+            _TEMPL = extract_templates()
     return _TEMPL
 
 def extract_templates():
